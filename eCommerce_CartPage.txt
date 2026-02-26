@@ -1,0 +1,6 @@
+Cart page Code
+	Product details
+		Image
+		Title
+		Quantity
+		Buy
